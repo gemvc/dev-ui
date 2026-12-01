@@ -1,0 +1,25 @@
+{
+    "name": "gemvc/dev-ui",
+    "description": "Development UI, Assistant, and Monitoring surfaces for GEMVC framework. Internal ecosystem package — install with --dev only.",
+    "type": "library",
+    "homepage": "https://gemvc.de",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Gemvc\\Core\\Developer\\": "src/Developer/",
+            "Gemvc\\Core\\Assistant\\": "src/Assistant/",
+            "Gemvc\\Core\\Monitoring\\": "src/Monitoring/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ali Khorsandfard",
+            "email": "ali.khorsandfard@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
