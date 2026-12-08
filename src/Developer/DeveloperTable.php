@@ -1,4 +1,6 @@
 <?php
+
+declare(strict_types=1);
 /**
  * Developer Table Layer
  * 
@@ -280,7 +282,7 @@ class DeveloperTable extends Table
             }
             $columns = [];
             while (($row = $result->fetch(PDO::FETCH_ASSOC)) !== false) {
-                if (is_array($row) && isset($row['Field']) && is_string($row['Field'])) {
+                if (isset($row['Field']) && is_string($row['Field'])) {
                     $columns[] = $row['Field'];
                 }
             }
